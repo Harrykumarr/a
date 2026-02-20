@@ -866,7 +866,7 @@
           formData.set('skills', skills.join(', ') || 'Not provided');
 
           try {
-            const response = await fetch('http://localhost:3001/api/career', {
+            const response = await fetch('https://asionix-website-backend.onrender.com/api/career', {
               method: 'POST',
               body: formData,
             });
