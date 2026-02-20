@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Asionix Technologies and Services Private Limited</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background: var(--primary-blue);
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--highlight-orange);
+            margin-bottom: 15px;
+        }
+        .page-header p {
+            font-size: 18px;
+            color: var(--text-gray);
+        }
+        .about-page {
+            padding: 80px 0;
+            background: #f5f5f5;
+        }
+        .about-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+        .about-intro-content h2 {
+            font-size: 36px;
+            margin-bottom: 25px;
+            color: var(--primary-blue);
+        }
+        .about-intro-content p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .about-intro-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+        .mission-vision {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+        .mission-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        .mission-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            background: var(--gradient-orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: #fff;
+        }
+        .mission-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+        .mission-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        @media (max-width: 992px) {
+            .about-intro { grid-template-columns: 1fr; }
+            .mission-vision { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <a href="mailto:asionix@gmail.com"><i class="fas fa-envelope"></i> asionix@gmail.com</a>
+                <a href="tel:+919949455395"><i class="fas fa-phone"></i> +91 9949455395</a>
+            </div>
+            <div class="top-bar-right">
+                <a href="https://wa.me/919949455395" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/logo.png" alt="Asionix Logo">
+                    <span class="logo-text">ASIONIX</span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="#services">Services</a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">M</span>obile Development</h4>
+                            <ul>
+                                <li><a href="services/android-development.html">Android Development</a></li>
+                                <li><a href="services/iphone-development.html">iPhone Development</a></li>
+                                <li><a href="services/react-native.html">Cross Platform</a></li>
+                                <li><a href="services/react-native.html">React Native Development</a></li>
+                                <li><a href="services/flutter-development.html">Flutter Development</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">W</span>eb Development</h4>
+                            <ul>
+                                <li><a href="services/php-development.html">PHP Development</a></li>
+                                <li><a href="services/reactjs-development.html">ReactJS Development</a></li>
+                                <li><a href="services/nodejs-development.html">NodeJS Development</a></li>
+                                <li><a href="services/wordpress-development.html">WordPress Development</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">D</span>igital Transformation</h4>
+                            <ul>
+                                <li><a href="services/salesforce.html">Salesforce</a></li>
+                                <li><a href="services/erp-framework.html">Inhouse ERP Framework</a></li>
+                                <li><a href="services/odoo.html">Odoo</a></li>
+                                <li><a href="services/cicd-framework.html">CI/CD Framework</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">D</span>igital Marketing Services</h4>
+                            <ul>
+                                <li><a href="services/seo.html">SEO</a></li>
+                                <li><a href="services/social-media-marketing.html">SMO</a></li>
+                                <li><a href="services/social-media-marketing.html">SMM</a></li>
+                                <li><a href="services/email-marketing.html">Email Marketing</a></li>
+                                <li><a href="services/content-writing.html">Content Writing</a></li>
+                                <li><a href="services/ppc-services.html">PPC Services</a></li>
+                                <li><a href="services/brand-management.html">Brand Management</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">V</span>FX Services</h4>
+                            <ul>
+                                <li><a href="services/vfx-animation.html">3D Animation</a></li>
+                                <li><a href="services/vfx-animation.html">Motion Graphics</a></li>
+                                <li><a href="services/vfx-animation.html">Video Editing</a></li>
+                                <li><a href="services/vfx-animation.html">Visual Effects</a></li>
+                                <li><a href="services/vfx-animation.html">Compositing</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">S</span>AP Services</h4>
+                            <ul>
+                                <li><a href="services/sap-fico.html">SAP FICO</a></li>
+                                <li><a href="services/sap-mm.html">SAP MM</a></li>
+                                <li><a href="services/sap-sd.html">SAP SD</a></li>
+                                <li><a href="services/sap-abap.html">SAP ABAP</a></li>
+                                <li><a href="services/sap-s4hana.html">SAP S/4HANA</a></li>
+                                <li><a href="services/sap-basis.html">SAP Basis</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">I</span>ndustry Skill Training</h4>
+                            <ul>
+                                <li><a href="services/fullstack-training.html">Full Stack Development</a></li>
+                                <li><a href="services/ai-ml-training.html">Artificial Intelligence</a></li>
+                                <li><a href="services/machine-learning.html">Machine Learning</a></li>
+                                <li><a href="services/data-science-training.html">Data Science</a></li>
+                                <li><a href="services/cloud-training.html">Cloud Computing</a></li>
+                                <li><a href="services/cyber-security.html">Cyber Security</a></li>
+                                <li><a href="services/devops-training.html">DevOps</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="outsourcing.html">Outsourcing</a></li>
+                <li><a href="#">Our Product</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="career.html">Career</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+            <a href="contact.html" class="btn-quote">Get A Quote</a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Discover who we are and what drives us</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-page">
+        <div class="container">
+            <div class="about-intro">
+                <div class="about-intro-content">
+                    <h2>Welcome to Asionix Technologies</h2>
+                    <p>Asionix Technologies and Services Private Limited is a leading IT services company based in Hyderabad, India. We specialize in delivering innovative technology solutions that help businesses transform, grow, and succeed in the digital age.</p>
+                    <p>With a team of skilled professionals and a passion for excellence, we provide comprehensive services ranging from mobile app development to VFX services, ensuring our clients receive solutions tailored to their unique needs.</p>
+                </div>
+                <div class="about-intro-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="Team Meeting">
+                </div>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To empower businesses with cutting-edge technology solutions that drive growth, efficiency, and innovation. We are committed to delivering excellence in every project we undertake.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>To be a globally recognized technology partner, known for our innovation, quality, and commitment to client success. We aim to shape the future of digital transformation.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="card-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Our Values</h3>
+                    <p>Integrity, innovation, and customer focus are at the core of everything we do. We believe in building lasting relationships based on trust and mutual growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>About Company</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="career.html">Career</a></li>
+                        <li><a href="outsourcing.html">Outsourcing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Mobile Services</h3>
+                    <ul>
+                        <li><a href="services/android-development.html">Android App Development</a></li>
+                        <li><a href="services/iphone-development.html">iPhone App Development</a></li>
+                        <li><a href="services/react-native.html">React Native Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Web Services</h3>
+                    <ul>
+                        <li><a href="services/fullstack-training.html">Web Apps Development</a></li>
+                        <li><a href="services/reactjs-development.html">React JS Development</a></li>
+                        <li><a href="services/nodejs-development.html">Node JS Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Digital Marketing</h3>
+                    <ul>
+                        <li><a href="services/seo.html">SEO</a></li>
+                        <li><a href="services/social-media-marketing.html">SMO</a></li>
+                        <li><a href="services/email-marketing.html">Email Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>VFX & Media</h3>
+                    <ul>
+                        <li><a href="services/vfx-animation.html">Visual Effects</a></li>
+                        <li><a href="services/vfx-animation.html">Motion Graphics</a></li>
+                        <li><a href="services/vfx-animation.html">3D Animation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <h3>Connect With Us</h3>
+                <div class="social-icons-footer">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div class="office-section">
+                    <div class="office-card">
+                        <img src="https://flagcdn.com/w40/in.png" alt="India Flag">
+                        <h4>Head Office</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana, India</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+919949455395">+91 9949455395</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:asionix@gmail.com">asionix@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Asionix Technologies and Services Private Limited © 2024 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919949455395" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

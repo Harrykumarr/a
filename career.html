@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career - Asionix Technologies and Services Private Limited</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Career Banner */
+      .career-banner {
+        background: linear-gradient(135deg, #0d2137 0%, #1a3a5c 100%);
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .career-banner h1 {
+        font-size: 42px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #ffffff;
+      }
+
+      .career-banner h1 span {
+        color: var(--highlight-orange);
+      }
+
+      .career-banner p {
+        color: #b0b0b0;
+        max-width: 700px;
+        margin: 0 auto 30px;
+        font-size: 16px;
+        line-height: 1.8;
+      }
+
+      .btn-jobs {
+        display: inline-block;
+        background: transparent;
+        border: 2px solid #ffffff;
+        color: #ffffff;
+        padding: 14px 35px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+
+      .btn-jobs:hover {
+        background: #ffffff;
+        color: #0a1628;
+      }
+
+      /* Gallery Section */
+      .gallery-section {
+        background: #f5f5f5;
+        padding: 80px 0;
+      }
+
+      .gallery-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+      }
+
+      .gallery-row {
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+      }
+
+      .gallery-item {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        width: 320px;
+        height: 220px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+      }
+
+      .gallery-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      }
+
+      .gallery-item .gallery-bg {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .gallery-item i {
+        font-size: 80px;
+        color: rgba(255, 255, 255, 0.8);
+      }
+
+      .gallery-item .overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+        padding: 25px 20px;
+      }
+
+      .gallery-item .overlay h3 {
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      .gallery-item .overlay p {
+        color: #b0b0b0;
+        font-size: 13px;
+      }
+
+      /* Job Application Form Section */
+      .job-form-section {
+        background: linear-gradient(135deg, #0d2137 0%, #1a3a5c 100%);
+        padding: 80px 0;
+      }
+
+      .job-form-section h2 {
+        text-align: center;
+        font-size: 36px;
+        color: var(--highlight-orange);
+        margin-bottom: 50px;
+      }
+
+      .job-form {
+        max-width: 900px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.03);
+        padding: 50px;
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        margin-bottom: 25px;
+      }
+
+      .form-group {
+        margin-bottom: 0;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: 500;
+        color: var(--highlight-orange);
+        font-size: 14px;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        padding: 14px 18px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+        background: #ffffff;
+        color: #333;
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        transition: border-color 0.3s ease;
+      }
+
+      .form-group input:focus {
+        outline: none;
+        border-color: var(--highlight-orange);
+      }
+
+      .form-group input::placeholder {
+        color: #999;
+      }
+
+      /* Skills Section */
+      .skills-section {
+        margin: 30px 0;
+      }
+
+      .skills-section h4 {
+        color: var(--highlight-orange);
+        margin-bottom: 20px;
+        font-size: 15px;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+
+      .skill-checkbox {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #ffffff;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      .skill-checkbox input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--highlight-orange);
+        cursor: pointer;
+      }
+
+      /* File Upload */
+      .file-upload {
+        position: relative;
+      }
+
+      .file-upload input[type="file"] {
+        padding: 12px;
+      }
+
+      /* Submit Button */
+      .btn-submit {
+        display: block;
+        width: 220px;
+        margin: 40px auto 0;
+        background: #1e88e5;
+        color: #ffffff;
+        padding: 16px 40px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .btn-submit:hover {
+        background: #1565c0;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(30, 136, 229, 0.4);
+      }
+
+      /* Why Join Section */
+      .why-join-section {
+        background: #f5f5f5;
+        padding: 80px 0;
+      }
+
+      .why-join-section h2 {
+        text-align: center;
+        font-size: 32px;
+        color: #0a1628;
+        margin-bottom: 50px;
+      }
+
+      .why-join-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+      }
+
+      .why-card {
+        background: #ffffff;
+        border-radius: 15px;
+        padding: 35px 25px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        transition: all 0.3s ease;
+      }
+
+      .why-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .why-card i {
+        font-size: 45px;
+        color: var(--highlight-orange);
+        margin-bottom: 20px;
+      }
+
+      .why-card h4 {
+        font-size: 18px;
+        color: #0a1628;
+        margin-bottom: 12px;
+      }
+
+      .why-card p {
+        color: #666;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 992px) {
+        .gallery-row {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+
+        .skills-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .why-join-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 576px) {
+        .why-join-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .job-form {
+          padding: 30px 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-left">
+          <a href="mailto:asionix@gmail.com"
+            ><i class="fas fa-envelope"></i> asionix@gmail.com</a
+          >
+          <a href="tel:+919949455395"
+            ><i class="fas fa-phone"></i> +91 9949455395</a
+          >
+        </div>
+        <div class="top-bar-right">
+          <a href="https://wa.me/919949455395" target="_blank"
+            ><i class="fab fa-whatsapp"></i
+          ></a>
+          <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">
+            <img src="assets/logo.png" alt="Asionix Logo" />
+            <span class="logo-text">ASIONIX</span>
+          </a>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-dropdown">
+                    <a href="#services">Services</a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">M</span>obile Development</h4>
+                            <ul>
+                                <li><a href="services/android-development.html">Android Development</a></li>
+                                <li><a href="services/iphone-development.html">iPhone Development</a></li>
+                                <li><a href="services/react-native.html">Cross Platform</a></li>
+                                <li><a href="services/react-native.html">React Native Development</a></li>
+                                <li><a href="services/flutter-development.html">Flutter Development</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">W</span>eb Development</h4>
+                            <ul>
+                                <li><a href="services/php-development.html">PHP Development</a></li>
+                                <li><a href="services/reactjs-development.html">ReactJS Development</a></li>
+                                <li><a href="services/nodejs-development.html">NodeJS Development</a></li>
+                                <li><a href="services/wordpress-development.html">WordPress Development</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">D</span>igital Transformation</h4>
+                            <ul>
+                                <li><a href="services/salesforce.html">Salesforce</a></li>
+                                <li><a href="services/erp-framework.html">Inhouse ERP Framework</a></li>
+                                <li><a href="services/odoo.html">Odoo</a></li>
+                                <li><a href="services/cicd-framework.html">CI/CD Framework</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">D</span>igital Marketing Services</h4>
+                            <ul>
+                                <li><a href="services/seo.html">SEO</a></li>
+                                <li><a href="services/social-media-marketing.html">SMO</a></li>
+                                <li><a href="services/social-media-marketing.html">SMM</a></li>
+                                <li><a href="services/email-marketing.html">Email Marketing</a></li>
+                                <li><a href="services/content-writing.html">Content Writing</a></li>
+                                <li><a href="services/ppc-services.html">PPC Services</a></li>
+                                <li><a href="services/brand-management.html">Brand Management</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">V</span>FX Services</h4>
+                            <ul>
+                                <li><a href="services/vfx-animation.html">3D Animation</a></li>
+                                <li><a href="services/vfx-animation.html">Motion Graphics</a></li>
+                                <li><a href="services/vfx-animation.html">Video Editing</a></li>
+                                <li><a href="services/vfx-animation.html">Visual Effects</a></li>
+                                <li><a href="services/vfx-animation.html">Compositing</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">S</span>AP Services</h4>
+                            <ul>
+                                <li><a href="services/sap-fico.html">SAP FICO</a></li>
+                                <li><a href="services/sap-mm.html">SAP MM</a></li>
+                                <li><a href="services/sap-sd.html">SAP SD</a></li>
+                                <li><a href="services/sap-abap.html">SAP ABAP</a></li>
+                                <li><a href="services/sap-s4hana.html">SAP S/4HANA</a></li>
+                                <li><a href="services/sap-basis.html">SAP Basis</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">I</span>ndustry Skill Training</h4>
+                            <ul>
+                                <li><a href="services/fullstack-training.html">Full Stack Development</a></li>
+                                <li><a href="services/ai-ml-training.html">Artificial Intelligence</a></li>
+                                <li><a href="services/machine-learning.html">Machine Learning</a></li>
+                                <li><a href="services/data-science-training.html">Data Science</a></li>
+                                <li><a href="services/cloud-training.html">Cloud Computing</a></li>
+                                <li><a href="services/cyber-security.html">Cyber Security</a></li>
+                                <li><a href="services/devops-training.html">DevOps</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="outsourcing.html">Outsourcing</a></li>
+          <li><a href="#products">Our Product</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="career.html" class="active">Career</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+        <a href="contact.html" class="btn-quote">Get A Quote</a>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Career Banner -->
+    <section class="career-banner">
+      <div class="container">
+        <h1>Work at <span>Asionix Technologies</span> Services</h1>
+        <p>
+          We design and develop solutions that empower businesses to thrive.
+          Partnering with visionaries like you, we collaborate to craft
+          exceptional, world-class products
+        </p>
+        <a href="#apply" class="btn-jobs">View Jobs Position</a>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="gallery-wrapper">
+          <div class="gallery-row">
+            <div class="gallery-item">
+              <div
+                class="gallery-bg"
+                style="
+                  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+                "
+              >
+                <i class="fas fa-birthday-cake"></i>
+              </div>
+              <div class="overlay">
+                <h3>Birthday Celebration</h3>
+                <p>
+                  Follow us on Facebook to explore what life at Asionix is all
+                  about!
+                </p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div
+                class="gallery-bg"
+                style="
+                  background: linear-gradient(135deg, #48dbfb 0%, #0abde3 100%);
+                "
+              >
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="overlay">
+                <h3>We Celebrate</h3>
+                <p>
+                  Connect with us on LinkedIn to discover the latest job
+                  opportunities!
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-row">
+            <div class="gallery-item">
+              <div
+                class="gallery-bg"
+                style="
+                  background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+                "
+              >
+                <i class="fas fa-chalkboard-teacher"></i>
+              </div>
+              <div class="overlay">
+                <h3>Presentation</h3>
+                <p>
+                  Attract, recruit, and onboard top talent to build a
+                  high-performing team.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Job Application Form -->
+    <section class="job-form-section" id="apply">
+      <div class="container">
+        <h2>Discover Amazing Opportunities Today</h2>
+        <form class="job-form" id="careerForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name:</label>
+              <input type="text" name="name" placeholder="Full Name" required />
+            </div>
+            <div class="form-group">
+              <label>Email:</label>
+              <input
+                type="email"
+                name="email"
+                placeholder="Email address"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Mobile No:</label>
+              <input
+                type="tel"
+                name="mobile"
+                placeholder="Mobile No"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label>Job Title:</label>
+              <input
+                type="text"
+                name="job_title"
+                placeholder="Job Title"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="skills-section">
+            <h4>Please select all the skills you have:</h4>
+            <div class="skills-grid">
+              <label class="skill-checkbox">
+                <input type="checkbox" /> PHP Developer (CodeIgniter/Laravel)
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Java Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Node JS Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> C# Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Python Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> .NET Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> React Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Android Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Angular Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> iOS Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> HTML/CSS Developer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Data Scientist
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> VFX Artist
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Motion Graphics Designer
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> 3D Animator
+              </label>
+              <label class="skill-checkbox">
+                <input type="checkbox" /> Video Editor
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Job Experience:</label>
+              <input
+                type="text"
+                name="experience"
+                placeholder="e.g. 2 years"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label>Current CTC:</label>
+              <input type="text" name="current_ctc" placeholder="e.g. 5 LPA" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Expected CTC:</label>
+              <input
+                type="text"
+                name="expected_ctc"
+                placeholder="e.g. 8 LPA"
+                required
+              />
+            </div>
+            <div class="form-group file-upload">
+              <label>Upload Your CV:</label>
+              <input type="file" name="resume" accept=".pdf,.doc,.docx" required />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Why Join Us Section -->
+    <section class="why-join-section">
+      <div class="container">
+        <h2>Why Join Asionix?</h2>
+        <div class="why-join-grid">
+          <div class="why-card">
+            <i class="fas fa-rocket"></i>
+            <h4>Career Growth</h4>
+            <p>
+              Unlock your potential with continuous learning and advancement
+              opportunities.
+            </p>
+          </div>
+          <div class="why-card">
+            <i class="fas fa-users"></i>
+            <h4>Great Team</h4>
+            <p>
+              Work with talented professionals in a collaborative environment.
+            </p>
+          </div>
+          <div class="why-card">
+            <i class="fas fa-laptop-house"></i>
+            <h4>Work-Life Balance</h4>
+            <p>Flexible working hours and remote work options available.</p>
+          </div>
+          <div class="why-card">
+            <i class="fas fa-gift"></i>
+            <h4>Benefits</h4>
+            <p>
+              Competitive salary, health insurance, and performance bonuses.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>About Company</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="career.html">Career</a></li>
+              <li><a href="outsourcing.html">Outsourcing</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Mobile Services</h4>
+            <ul>
+              <li><a href="services/android-development.html">Android App Development</a></li>
+              <li><a href="services/android-development.html">Android UI-UX App Development</a></li>
+              <li><a href="services/android-development.html">Android Game Development</a></li>
+              <li><a href="services/iphone-development.html">iPhone App Development</a></li>
+              <li><a href="services/iphone-development.html">iPhone UI-UX App Development</a></li>
+              <li><a href="services/iphone-development.html">iPhone Game Development</a></li>
+              <li><a href="services/iphone-development.html">iPad App Development</a></li>
+              <li><a href="services/react-native.html">React Native App Development</a></li>
+              <li><a href="services/android-development.html">Kotlin App Development</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Web Services</h4>
+            <ul>
+              <li><a href="services/fullstack-training.html">Web Apps Development</a></li>
+              <li><a href="services/php-development.html">PHP Development</a></li>
+              <li><a href="services/fullstack-training.html">JAVA Development</a></li>
+              <li><a href="services/fullstack-training.html">Angular JS Development</a></li>
+              <li><a href="services/nodejs-development.html">Node JS Development</a></li>
+              <li><a href="services/reactjs-development.html">React JS Development</a></li>
+              <li><a href="services/fullstack-training.html">Python Development</a></li>
+              <li><a href="services/fullstack-training.html">Django Development</a></li>
+              <li><a href="services/php-development.html">Laravel Development</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Data Management</h4>
+            <ul>
+              <li><a href="services/data-science-training.html">Data Migration</a></li>
+              <li><a href="services/data-science-training.html">Data Mining</a></li>
+              <li><a href="services/data-science-training.html">Data Visualization</a></li>
+              <li><a href="services/data-science-training.html">Data Analytics & Reporting</a></li>
+            </ul>
+            <h4 style="margin-top: 20px">Digital Marketing</h4>
+            <ul>
+              <li><a href="services/seo.html">SEO</a></li>
+              <li><a href="services/social-media-marketing.html">SMO</a></li>
+              <li><a href="services/email-marketing.html">Email Marketing</a></li>
+              <li><a href="services/brand-management.html">Brand Management</a></li>
+              <li><a href="services/ppc-services.html">Meta Ads</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Shipping & Delivery</a></li>
+              <li><a href="#">Refund Policy</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <h4 style="margin-top: 20px">Connect With Us</h4>
+            <div class="footer-social">
+              <a href="https://wa.me/919949455395"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Head Office</h4>
+            <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px">
+              <i
+                class="fas fa-map-marker-alt"
+                style="color: var(--highlight-orange); margin-right: 8px"
+              ></i>
+              Hyderabad, Telangana, India
+            </p>
+            <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px">
+              <i
+                class="fas fa-phone"
+                style="color: var(--highlight-orange); margin-right: 8px"
+              ></i>
+              <a href="tel:+919949455395" style="color: #b0b0b0"
+                >+91 9949455395</a
+              >
+            </p>
+            <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px">
+              <i
+                class="fab fa-whatsapp"
+                style="color: var(--highlight-orange); margin-right: 8px"
+              ></i>
+              <a href="https://wa.me/919949455395" style="color: #b0b0b0"
+                >WhatsApp</a
+              >
+            </p>
+            <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px">
+              <i
+                class="fas fa-envelope"
+                style="color: var(--highlight-orange); margin-right: 8px"
+              ></i>
+              <a href="mailto:asionix@gmail.com" style="color: #b0b0b0"
+                >asionix@gmail.com</a
+              >
+            </p>
+            <p style="color: #b0b0b0; font-size: 14px">
+              <i
+                class="fas fa-clock"
+                style="color: var(--highlight-orange); margin-right: 8px"
+              ></i>
+              Opening Hours: 10:00 - 18:00
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Copyright -->
+    <div class="copyright">
+      <div class="container">
+        <p>Asionix © 2024 All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919949455395" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+      (function () {
+        const jobForm = document.querySelector('.job-form');
+        if (!jobForm) return;
+
+        jobForm.addEventListener('submit', async function (e) {
+          e.preventDefault();
+
+          const submitBtn = document.querySelector('.btn-submit');
+          const originalText = submitBtn.textContent;
+          submitBtn.textContent = 'Sending...';
+          submitBtn.disabled = true;
+
+          const formData = new FormData(jobForm);
+
+          // Collect checked skills
+          const skills = [];
+          document.querySelectorAll('.skill-checkbox input:checked').forEach((cb) => {
+            skills.push(cb.parentElement.textContent.trim());
+          });
+          formData.set('skills', skills.join(', ') || 'Not provided');
+
+          try {
+            const response = await fetch('http://localhost:3001/api/career', {
+              method: 'POST',
+              body: formData,
+            });
+
+            const data = await response.json().catch(() => ({}));
+            if (!response.ok) throw new Error(data.error || 'Submission failed');
+
+            alert('Thank you for applying! Your application has been submitted successfully. We will contact you soon.');
+            jobForm.reset();
+          } catch (error) {
+            console.error('Submission error', error);
+            alert('Oops! Something went wrong. Please try again or contact us directly at asionixtechnologies@gmail.com');
+          } finally {
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+          }
+        });
+      })();
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

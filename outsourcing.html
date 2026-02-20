@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outsourcing - Asionix Technologies and Services Private Limited</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Hero Banner */
+        .outsourcing-hero {
+            background: linear-gradient(135deg, #0d2137 0%, #1a3a5c 100%);
+            padding: 80px 0;
+            display: flex;
+            align-items: center;
+        }
+        .outsourcing-hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .hero-content h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+        .hero-content h1 span {
+            color: var(--highlight-orange);
+        }
+        .hero-content p {
+            color: #b0b0b0;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .hero-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .hero-image {
+            background: linear-gradient(135deg, #1e88e5 0%, #1565c0 100%);
+            border-radius: 15px;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 350px;
+        }
+        .hero-image i {
+            font-size: 150px;
+            color: rgba(255,255,255,0.3);
+        }
+
+        /* Benefits Section */
+        .benefits-section {
+            background: #f5f5f5;
+            padding: 80px 0;
+        }
+        .benefits-section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: #0a1628;
+            margin-bottom: 50px;
+        }
+        .benefits-section h2 span {
+            color: var(--highlight-orange);
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .benefit-card {
+            background: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        .benefit-image {
+            height: 200px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .benefit-image i {
+            font-size: 70px;
+            color: rgba(255,255,255,0.8);
+        }
+        .benefit-card h3 {
+            padding: 25px 25px 10px;
+            font-size: 20px;
+            color: #0a1628;
+        }
+        .benefit-card p {
+            padding: 0 25px 25px;
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* Expertise Section */
+        .expertise-section {
+            background: var(--primary-blue);
+            padding: 80px 0;
+        }
+        .expertise-section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: #ffffff;
+            margin-bottom: 50px;
+        }
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .expertise-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .expertise-card:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: var(--highlight-orange);
+            transform: translateY(-5px);
+        }
+        .expertise-card i {
+            font-size: 40px;
+            color: var(--highlight-orange);
+            margin-bottom: 15px;
+        }
+        .expertise-card h4 {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #f5a623 0%, #f7931e 100%);
+            padding: 60px 0;
+            text-align: center;
+        }
+        .cta-section h2 {
+            font-size: 32px;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+        .cta-section p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 30px;
+        }
+        .btn-cta {
+            display: inline-block;
+            background: #0a1628;
+            color: #ffffff;
+            padding: 15px 40px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-cta:hover {
+            background: #0d2137;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 992px) {
+            .outsourcing-hero .container {
+                grid-template-columns: 1fr;
+            }
+            .hero-image {
+                order: -1;
+            }
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            .expertise-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <a href="mailto:asionix@gmail.com"><i class="fas fa-envelope"></i> asionix@gmail.com</a>
+                <a href="tel:+919949455395"><i class="fas fa-phone"></i> +91 9949455395</a>
+            </div>
+            <div class="top-bar-right">
+                <a href="https://wa.me/919949455395" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/logo.png" alt="Asionix Logo">
+                    <span class="logo-text">ASIONIX</span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li class="has-dropdown">
+                    <a href="#services">Services</a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">M</span>obile Development</h4>
+                            <ul>
+                                <li><a href="services/android-development.html">Android Development</a></li>
+                                <li><a href="services/iphone-development.html">iPhone Development</a></li>
+                                <li><a href="services/react-native.html">Cross Platform</a></li>
+                                <li><a href="services/react-native.html">React Native Development</a></li>
+                                <li><a href="services/flutter-development.html">Flutter Development</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">W</span>eb Development</h4>
+                            <ul>
+                                <li><a href="services/php-development.html">PHP Development</a></li>
+                                <li><a href="services/reactjs-development.html">ReactJS Development</a></li>
+                                <li><a href="services/nodejs-development.html">NodeJS Development</a></li>
+                                <li><a href="services/wordpress-development.html">WordPress Development</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">D</span>igital Transformation</h4>
+                            <ul>
+                                <li><a href="services/salesforce.html">Salesforce</a></li>
+                                <li><a href="services/erp-framework.html">Inhouse ERP Framework</a></li>
+                                <li><a href="services/odoo.html">Odoo</a></li>
+                                <li><a href="services/cicd-framework.html">CI/CD Framework</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">D</span>igital Marketing Services</h4>
+                            <ul>
+                                <li><a href="services/seo.html">SEO</a></li>
+                                <li><a href="services/social-media-marketing.html">SMO</a></li>
+                                <li><a href="services/social-media-marketing.html">SMM</a></li>
+                                <li><a href="services/email-marketing.html">Email Marketing</a></li>
+                                <li><a href="services/content-writing.html">Content Writing</a></li>
+                                <li><a href="services/ppc-services.html">PPC Services</a></li>
+                                <li><a href="services/brand-management.html">Brand Management</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">V</span>FX Services</h4>
+                            <ul>
+                                <li><a href="services/vfx-animation.html">3D Animation</a></li>
+                                <li><a href="services/vfx-animation.html">Motion Graphics</a></li>
+                                <li><a href="services/vfx-animation.html">Video Editing</a></li>
+                                <li><a href="services/vfx-animation.html">Visual Effects</a></li>
+                                <li><a href="services/vfx-animation.html">Compositing</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">S</span>AP Services</h4>
+                            <ul>
+                                <li><a href="services/sap-fico.html">SAP FICO</a></li>
+                                <li><a href="services/sap-mm.html">SAP MM</a></li>
+                                <li><a href="services/sap-sd.html">SAP SD</a></li>
+                                <li><a href="services/sap-abap.html">SAP ABAP</a></li>
+                                <li><a href="services/sap-s4hana.html">SAP S/4HANA</a></li>
+                                <li><a href="services/sap-basis.html">SAP Basis</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h4><span class="highlight">I</span>ndustry Skill Training</h4>
+                            <ul>
+                                <li><a href="services/fullstack-training.html">Full Stack Development</a></li>
+                                <li><a href="services/ai-ml-training.html">Artificial Intelligence</a></li>
+                                <li><a href="services/machine-learning.html">Machine Learning</a></li>
+                                <li><a href="services/data-science-training.html">Data Science</a></li>
+                                <li><a href="services/cloud-training.html">Cloud Computing</a></li>
+                                <li><a href="services/cyber-security.html">Cyber Security</a></li>
+                                <li><a href="services/devops-training.html">DevOps</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="outsourcing.html" class="active">Outsourcing</a></li>
+                <li><a href="#products">Our Product</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="career.html">Career</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+            <a href="contact.html" class="btn-quote">Get A Quote</a>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="outsourcing-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Hire Dedicated Resource at <span>Best Price</span></h1>
+                <p>From startups to large enterprises, we deliver our customer's expectations meeting excellence of our app developers. Within a short span, Asionix has emerged as one of the top development companies in India and across the world.</p>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <h2>Additional Benefits When You Hire Dedicated Developer From <span>Asionix</span></h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-image" style="background: linear-gradient(135deg, #1e88e5 0%, #1565c0 100%);">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Experienced Team</h3>
+                    <p>We are well known for using agile methodology and have an experienced and professional team dedicated to delivering quality solutions.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-image" style="background: linear-gradient(135deg, #43a047 0%, #2e7d32 100%);">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Tech Support</h3>
+                    <p>You can contact our support team anytime. We are always ready to help you out with any technical issues or queries.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-image" style="background: linear-gradient(135deg, #f5a623 0%, #f7931e 100%);">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security</h3>
+                    <p>We ensure your app is 100% safe with data confidentiality when working with Asionix. Your data security is our priority.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise-section">
+        <div class="container">
+            <h2>Our Dedicated Developer Expertise</h2>
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <i class="fab fa-android"></i>
+                    <h4>Android App Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fab fa-apple"></i>
+                    <h4>iPhone App Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>Cross-platform App Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-link"></i>
+                    <h4>Blockchain Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fab fa-java"></i>
+                    <h4>Java Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fab fa-microsoft"></i>
+                    <h4>.Net Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fab fa-wordpress"></i>
+                    <h4>WordPress Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h4>Game App Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-code"></i>
+                    <h4>Web Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h4>eCommerce Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h4>UI/UX Designer</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fab fa-python"></i>
+                    <h4>Python Developers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-film"></i>
+                    <h4>VFX Artists</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-video"></i>
+                    <h4>Motion Graphics Designers</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-cube"></i>
+                    <h4>3D Animators</h4>
+                </div>
+                <div class="expertise-card">
+                    <i class="fas fa-edit"></i>
+                    <h4>Video Editors</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Start Your Project?</h2>
+            <p>Contact us today and let's discuss how we can help you achieve your goals.</p>
+            <a href="contact.html" class="btn-cta">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="career.html">Career</a></li>
+                        <li><a href="outsourcing.html">Outsourcing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Mobile Services</h4>
+                    <ul>
+                        <li><a href="services/android-development.html">Android App Development</a></li>
+                        <li><a href="services/android-development.html">Android UI-UX App Development</a></li>
+                        <li><a href="services/android-development.html">Android Game Development</a></li>
+                        <li><a href="services/iphone-development.html">iPhone App Development</a></li>
+                        <li><a href="services/iphone-development.html">iPhone UI-UX App Development</a></li>
+                        <li><a href="services/iphone-development.html">iPhone Game Development</a></li>
+                        <li><a href="services/iphone-development.html">iPad App Development</a></li>
+                        <li><a href="services/react-native.html">React Native App Development</a></li>
+                        <li><a href="services/android-development.html">Kotlin App Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Web Services</h4>
+                    <ul>
+                        <li><a href="services/fullstack-training.html">Web Apps Development</a></li>
+                        <li><a href="services/php-development.html">PHP Development</a></li>
+                        <li><a href="services/fullstack-training.html">JAVA Development</a></li>
+                        <li><a href="services/fullstack-training.html">Angular JS Development</a></li>
+                        <li><a href="services/nodejs-development.html">Node JS Development</a></li>
+                        <li><a href="services/reactjs-development.html">React JS Development</a></li>
+                        <li><a href="services/fullstack-training.html">Python Development</a></li>
+                        <li><a href="services/fullstack-training.html">Django Development</a></li>
+                        <li><a href="services/php-development.html">Laravel Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Data Management</h4>
+                    <ul>
+                        <li><a href="services/data-science-training.html">Data Migration</a></li>
+                        <li><a href="services/data-science-training.html">Data Mining</a></li>
+                        <li><a href="services/data-science-training.html">Data Visualization</a></li>
+                        <li><a href="services/data-science-training.html">Data Analytics & Reporting</a></li>
+                    </ul>
+                    <h4 style="margin-top: 20px;">Digital Marketing</h4>
+                    <ul>
+                        <li><a href="services/seo.html">SEO</a></li>
+                        <li><a href="services/social-media-marketing.html">SMO</a></li>
+                        <li><a href="services/email-marketing.html">Email Marketing</a></li>
+                        <li><a href="services/brand-management.html">Brand Management</a></li>
+                        <li><a href="services/ppc-services.html">Meta Ads</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                    <h4 style="margin-top: 20px;">Connect With Us</h4>
+                    <div class="footer-social">
+                        <a href="https://wa.me/919949455395"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Head Office</h4>
+                    <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px;">
+                        <i class="fas fa-map-marker-alt" style="color: var(--highlight-orange); margin-right: 8px;"></i>
+                        Hyderabad, Telangana, India
+                    </p>
+                    <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px;">
+                        <i class="fas fa-phone" style="color: var(--highlight-orange); margin-right: 8px;"></i>
+                        <a href="tel:+919949455395" style="color: #b0b0b0;">+91 9949455395</a>
+                    </p>
+                    <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px;">
+                        <i class="fab fa-whatsapp" style="color: var(--highlight-orange); margin-right: 8px;"></i>
+                        <a href="https://wa.me/919949455395" style="color: #b0b0b0;">WhatsApp</a>
+                    </p>
+                    <p style="color: #b0b0b0; font-size: 14px; margin-bottom: 10px;">
+                        <i class="fas fa-envelope" style="color: var(--highlight-orange); margin-right: 8px;"></i>
+                        <a href="mailto:asionix@gmail.com" style="color: #b0b0b0;">asionix@gmail.com</a>
+                    </p>
+                    <p style="color: #b0b0b0; font-size: 14px;">
+                        <i class="fas fa-clock" style="color: var(--highlight-orange); margin-right: 8px;"></i>
+                        Opening Hours: 10:00 - 18:00
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        <div class="container">
+            <p>Asionix © 2024 All Rights Reserved.</p>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919949455395" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
